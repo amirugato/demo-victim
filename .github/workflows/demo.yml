@@ -7,4 +7,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: amirugato/demo-action@v1
+      - uses: amirugato/demo-action@39e592f5c06729f665f03ca9e6303e918e81335e
